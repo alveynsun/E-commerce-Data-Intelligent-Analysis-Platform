@@ -2,7 +2,7 @@
 # 请将您的 API Key 填写在这里
 
 # 硅基流动 API Key
-SILICONFLOW_API_KEY = "sk-wbfypnzbtyqviexjapsojxtlnvaoymqyugrfdabsixiaapbh"
+SILICONFLOW_API_KEY = ""
 
 # 数据库配置
 DATABASE_NAME = "ecommerce_ads.db"
